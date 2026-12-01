@@ -1,0 +1,26 @@
+[
+  {
+    "folder": "cookie-sales",
+    "source": "https://github.com/ddkryptonite/Power-BI-Analysis-Cookie-Company-Dataset",
+    "source_commit": "60c09ef3f12d3a16cadae036687ec737a0451d5c",
+    "original_files_verified": 5
+  },
+  {
+    "folder": "startup-hiring",
+    "source": "https://github.com/ddkryptonite/Power-BI-Analysis-StartUp-Hiring-Trends-2023",
+    "source_commit": "d5ddf3f08f3318ad1fc734795e58127228538334",
+    "original_files_verified": 4
+  },
+  {
+    "folder": "automobile-fuel-consumption",
+    "source": "https://github.com/ddkryptonite/Power-BI-Analysis-Automobil-Dataset",
+    "source_commit": "57b10612b20fb078335009df840e2eff06ce1979",
+    "original_files_verified": 4
+  },
+  {
+    "folder": "telecom-voice-quality",
+    "source": "https://github.com/ddkryptonite/Power-BI-Analysis-VoiceQuality-for-2-Telecom-Companies",
+    "source_commit": "8d19c8412b0138151675c08d6fe95a5976548796",
+    "original_files_verified": 4
+  }
+]
